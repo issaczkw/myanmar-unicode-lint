@@ -1,0 +1,16 @@
+{
+  "name": "myanmar-unicode-lint",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Find likely Zawgyi text and review Unicode replacements locally.",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "myanmar-lint": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
